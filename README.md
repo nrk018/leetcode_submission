@@ -6,7 +6,7 @@
 
 <p align="center">
   Personal solutions written in C++ from my own understanding.<br/>
-  Solutions are organized by upload date — one folder per day.
+  Solutions are organized by upload date 
 </p>
 
 ---
