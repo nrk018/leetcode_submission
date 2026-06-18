@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="leetcode_logo.png" alt="LeetCode" width="280" />
-</p>
-
 <h1 align="center">LeetCode Solutions</h1>
 
 <p align="center">
