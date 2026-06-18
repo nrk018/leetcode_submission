@@ -15,42 +15,4 @@
 | 18 Jun 2026 | [21](https://leetcode.com/problems/merge-two-sorted-lists/) | Merge Two Sorted Lists | [`q21_merge_list.cpp`](18%20june%202026/q21_merge_list.cpp) | O(n + m) | O(n + m) | Linked list, recursion, merge |
 | 18 Jun 2026 | [1344](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | Angle Between Hands of a Clock | [`clock.cpp`](18%20june%202026/clock.cpp) | O(1) | O(1) | Math, geometry |
 
----
 
-## Repository layout
-
-```
-leetcode_submission/
-├── leetcode_logo.png
-├── README.md
-├── c                          # compile / run helper
-├── compile_flags.txt
-├── include/
-│   └── bits/stdc++.h
-└── <date>/                    # e.g. 18 june 2026/
-    └── *.cpp                  # one file per problem
-```
-
----
-
-## Compile & run
-
-From the repo root:
-
-```bash
-# syntax check
-./c "18 june 2026/q3_longest_substring.cpp"
-
-# compile and run
-./c "18 june 2026/q3_longest_substring.cpp" run
-```
-
-Uses C++17 with `g++` (or `clang++` as fallback).
-
----
-
-## Notes
-
-- Each `.cpp` file includes a `main()` with sample test cases for local verification.
-- Time and space complexities reflect the approach used in that file, not necessarily the optimal LeetCode solution.
-- New days are added as new folders; this table is updated as problems are solved.
